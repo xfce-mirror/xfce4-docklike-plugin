@@ -97,7 +97,7 @@ msgstr "<b>Iespējotas tikai pirmās saīsnes (%u).</b>\n"
 
 #: src/SettingsDialog.cpp:46
 msgid "<b>Only the first hotkey is enabled.</b>\n"
-msgstr "<b>Iespējots tikai pirmā saīsne.</b>\n"
+msgstr "<b>Iespējota tikai pirmā saīsne.</b>\n"
 
 #: src/SettingsDialog.cpp:50
 msgid "<b>No hotkeys enabled.</b>\n"
