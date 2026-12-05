@@ -89,7 +89,18 @@ void SettingsDialog::popup()
 	if (xfce_titled_dialog_get_type() == 0)
 		return;
 
-	mBuilder = gtk_builder_new_from_resource("/_dialogs.ui");
+	mBuilder = gtk_builder_new();
+	gtk_builder_set_translation_domain(mBuilder, GETTEXT_PACKAGE);
+
+	GError* error = nullptr;
+	if (gtk_builder_add_from_resource(mBuilder, "/_dialogs.ui", &error) == 0)
+	{
+		g_critical("Failed to load data in the GtkBuilder: %s", error->message);
+		g_error_free(error);
+		g_object_unref(mBuilder);
+		return;
+	}
+
 	mSettingsDialog = (GtkWidget*)gtk_builder_get_object(mBuilder, "dialog");
 	gtk_window_set_role(GTK_WINDOW(mSettingsDialog), "xfce4-panel");
 	gtk_widget_show(mSettingsDialog);
@@ -349,11 +360,11 @@ void SettingsDialog::popup()
 				if (me->mPlugin->mHotkeys->mAddShortcutUIAvailable)
 					command += " --shortcuts";
 
-				GError* error = nullptr;
-				if (!g_spawn_command_line_async(command.c_str(), &error))
+				GError* _error = nullptr;
+				if (!g_spawn_command_line_async(command.c_str(), &_error))
 				{
-					g_warning("Failed to launch %s: %s", command.c_str(), error->message);
-					g_error_free(error);
+					g_warning("Failed to launch %s: %s", command.c_str(), _error->message);
+					g_error_free(_error);
 				}
 			}),
 			this);
