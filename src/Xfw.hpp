@@ -46,8 +46,8 @@ public:
 	void setVisibleGroups();
 
 	XfwScreen* mXfwScreen;
-	XfwWorkspaceGroup* mXfwWorkspaceGroup = nullptr;
 	Store::KeyStore<XfwWindow*, std::shared_ptr<GroupWindow>> mGroupWindows;
+	bool mWindowWorkspaceAvailable;
 
 private:
 	static std::string getGroupNameSys(XfwWindow* xfwWindow);

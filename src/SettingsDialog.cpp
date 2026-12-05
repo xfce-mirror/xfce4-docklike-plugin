@@ -133,10 +133,8 @@ void SettingsDialog::popup()
 		this);
 
 	GObject* onlyDisplayVisible = gtk_builder_get_object(mBuilder, "c_onlyDisplayVisible");
-#ifdef ENABLE_X11
-	if (GDK_IS_X11_DISPLAY(gdk_display_get_default()))
+	if (mPlugin->mXfw->mWindowWorkspaceAvailable)
 	{
-		// window<->workspace association only works on X11
 		gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(onlyDisplayVisible), mPlugin->mSettings->onlyDisplayVisible);
 		g_signal_connect(onlyDisplayVisible, "toggled",
 			G_CALLBACK(+[](GtkToggleButton* _onlyDisplayVisible, SettingsDialog* me) {
@@ -146,7 +144,6 @@ void SettingsDialog::popup()
 			this);
 	}
 	else
-#endif
 	{
 		gtk_widget_hide(GTK_WIDGET(onlyDisplayVisible));
 	}

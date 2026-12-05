@@ -168,14 +168,9 @@ void GroupWindow::updateState()
 	if (mGroup->mPlugin->mSettings->onlyDisplayVisible)
 	{
 		XfwWorkspace* windowWorkspace = xfw_window_get_workspace(mXfwWindow);
-
-		if (windowWorkspace != nullptr)
-		{
-			XfwWorkspace* activeWorkspace = xfw_workspace_group_get_active_workspace(mGroup->mPlugin->mXfw->mXfwWorkspaceGroup);
-
-			if (windowWorkspace != activeWorkspace)
-				onWorkspace = false;
-		}
+		onWorkspace =
+			windowWorkspace == nullptr
+			|| (xfw_workspace_get_state(windowWorkspace) & XFW_WORKSPACE_STATE_ACTIVE);
 	}
 
 	if (mGroup->mPlugin->mSettings->onlyDisplayScreen && gdk_display_get_n_monitors(gdk_display_get_default()) > 1)

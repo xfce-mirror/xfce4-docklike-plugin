@@ -23,6 +23,10 @@
 #include <gio/gdesktopappinfo.h>
 #include <libxfce4ui/libxfce4ui.h>
 
+#ifdef ENABLE_WAYLAND
+#include <gdk/gdkwayland.h>
+#endif
+
 #include <map>
 #include <unordered_set>
 
@@ -73,42 +77,29 @@ Xfw::Xfw(Plugin* plugin) : mPlugin(plugin)
 		}),
 		this);
 
-	// window<->workspace association only works on X11, where there is only one workspace group,
-	// but it can be destroyed on wayland, so let's manage this in a minimalist way
-	XfwWorkspaceManager* wpManager = xfw_screen_get_workspace_manager(mXfwScreen);
 	auto workspaceGroupCreated = +[](XfwWorkspaceManager* manager, XfwWorkspaceGroup* group, Xfw* me) {
-		if (me->mXfwWorkspaceGroup == nullptr)
-		{
-			me->mXfwWorkspaceGroup = XFW_WORKSPACE_GROUP(xfw_workspace_manager_list_workspace_groups(manager)->data);
-			g_signal_connect(G_OBJECT(me->mXfwWorkspaceGroup), "active-workspace-changed",
-				G_CALLBACK(+[](XfwScreen* screen, XfwWindow* xfwWindow, Xfw* _me) {
-					_me->setVisibleGroups();
-				}),
-				me);
-		}
+		g_signal_connect(G_OBJECT(group), "active-workspace-changed",
+			G_CALLBACK(+[](XfwScreen* screen, XfwWindow* xfwWindow, Xfw* _me) {
+				_me->setVisibleGroups();
+			}),
+			me);
 	};
-	auto workspaceGroupDestroyed = +[](XfwWorkspaceManager* manager, XfwWorkspaceGroup* group, Xfw* me) {
-		if (group == me->mXfwWorkspaceGroup)
-		{
-			GList* groups = xfw_workspace_manager_list_workspace_groups(manager);
-			if (groups == nullptr)
-			{
-				me->mXfwWorkspaceGroup = nullptr;
-			}
-			else
-			{
-				me->mXfwWorkspaceGroup = XFW_WORKSPACE_GROUP(groups->data);
-				g_signal_connect(G_OBJECT(me->mXfwWorkspaceGroup), "active-workspace-changed",
-					G_CALLBACK(+[](XfwScreen* screen, XfwWindow* xfwWindow, Xfw* _me) {
-						_me->setVisibleGroups();
-					}),
-					me);
-			}
-		}
-	};
-	g_signal_connect(wpManager, "workspace-group-created", G_CALLBACK(workspaceGroupCreated), this);
-	g_signal_connect(wpManager, "workspace-group-destroyed", G_CALLBACK(workspaceGroupDestroyed), this);
-	workspaceGroupDestroyed(wpManager, nullptr, this);
+	XfwWorkspaceManager* manager = xfw_screen_get_workspace_manager(mXfwScreen);
+	g_signal_connect(manager, "workspace-group-created", G_CALLBACK(workspaceGroupCreated), this);
+	for (GList* lp = xfw_workspace_manager_list_workspace_groups(manager); lp != nullptr; lp = lp->next)
+	{
+		workspaceGroupCreated(manager, XFW_WORKSPACE_GROUP(lp->data), this);
+	}
+
+	mWindowWorkspaceAvailable = true;
+#ifdef ENABLE_WAYLAND
+	if (GDK_IS_WAYLAND_DISPLAY(gdk_display_get_default()))
+	{
+		mWindowWorkspaceAvailable = gdk_wayland_display_query_registry(
+			gdk_display_get_default(),
+			"xfce_foreign_toplevel_manager_private_v1");
+	}
+#endif
 }
 
 Xfw::~Xfw()
@@ -116,8 +107,12 @@ Xfw::~Xfw()
 	// we need to to it manually now, so it isn't done automatically *after* mXfwScreen is released
 	mGroupWindows.clear();
 
-	g_signal_handlers_disconnect_by_data(xfw_screen_get_workspace_manager(mXfwScreen), this);
-	g_signal_handlers_disconnect_by_data(mXfwWorkspaceGroup, this);
+	XfwWorkspaceManager* manager = xfw_screen_get_workspace_manager(mXfwScreen);
+	g_signal_handlers_disconnect_by_data(manager, this);
+	for (GList* lp = xfw_workspace_manager_list_workspace_groups(manager); lp != nullptr; lp = lp->next)
+	{
+		g_signal_handlers_disconnect_by_data(lp->data, this);
+	}
 	g_signal_handlers_disconnect_by_data(mXfwScreen, this);
 	g_object_unref(mXfwScreen);
 }
