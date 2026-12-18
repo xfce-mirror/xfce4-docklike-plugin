@@ -24,7 +24,7 @@ msgstr ""
 
 #: src/AppInfos.cpp:362
 msgid "Select Launcher"
-msgstr "Жөнелткішті таңдау"
+msgstr "Іске қосқышты таңдау"
 
 #: src/AppInfos.cpp:363
 msgid "_Cancel"
@@ -44,35 +44,35 @@ msgstr "Докқа бекіту"
 
 #: src/Group.cpp:999
 msgid "Add activation shortcut..."
-msgstr "Белсендіру жарлығын қосу..."
+msgstr "Белсендіруге арналған пернелер тіркесімін қосу..."
 
 #: src/Group.cpp:1010
 msgid "Manage activation shortcut..."
-msgstr "Белсендіру жарлығын басқару..."
+msgstr "Белсендіруге арналған пернелер тіркесімін басқару..."
 
 #: src/Group.cpp:1032
 msgid "Edit Launcher..."
-msgstr "Жөнелткішті түзету..."
+msgstr "Іске қосқышты түзету..."
 
 #: src/Group.cpp:1040 src/_dialogs.ui:231
 msgid "Launch new instance"
-msgstr "Жаңа данасын жіберу"
+msgstr "Жаңа данасын іске қосу"
 
 #. when a pinned app loses its icon (typically the app is uninstalled) the
 #. user may want to remove it from the dock
 #: src/Group.cpp:1072
 msgid "Remove"
-msgstr "Өшіру"
+msgstr "Алып тастау"
 
 #. we weren't able to find a launcher for this app, let the user set it
 #. manually
 #: src/Group.cpp:1085
 msgid "Select Launcher..."
-msgstr "Жөнелткішті таңдау..."
+msgstr "Іске қосқышты таңдау..."
 
 #: src/Group.cpp:1094
 msgid "Create Launcher..."
-msgstr "Жөнелткішті жасау..."
+msgstr "Іске қосқыш жасау..."
 
 #: src/Group.cpp:1106
 msgid "Window Actions"
@@ -142,7 +142,7 @@ msgstr "Тек ағымдағы дисплейдегі қолданбалард�
 
 #: src/_dialogs.ui:160
 msgid "Show preview thumbnails for open windows"
-msgstr "Ашық терезелер үшін алдын ала қарау эскиздерін көрсету"
+msgstr "Ашық терезелердің нобайларын көрсету"
 
 #: src/_dialogs.ui:176
 msgid "Show the number of open windows (if more than 2)"
@@ -166,7 +166,7 @@ msgstr "Ештеңе істемеу"
 
 #: src/_dialogs.ui:254
 msgid "Behavior"
-msgstr "Мінез-құлығы"
+msgstr "Жұмыс тәртібі"
 
 #: src/_dialogs.ui:287
 msgid "Active indicator style:"
@@ -226,7 +226,7 @@ msgstr "Сол жақ"
 
 #: src/_dialogs.ui:375
 msgid "Get indicator color from theme"
-msgstr "Индикатор түсін тақырыптан алу"
+msgstr "Индикатор түсін темадан алу"
 
 #: src/_dialogs.ui:401
 msgid "Active indicator:"
@@ -238,19 +238,19 @@ msgstr "Белсенді емес индикатор:"
 
 #: src/_dialogs.ui:452
 msgid "Force icon size:"
-msgstr "Таңбаша өлшемін мәжбүрлеу:"
+msgstr "Таңбашаға бекітілген өлшем беру:"
 
 #: src/_dialogs.ui:496
 msgid "Preview width:"
-msgstr "Алдын ала қарау ені:"
+msgstr "Нобай ені:"
 
 #: src/_dialogs.ui:525
 msgid "Preview height:"
-msgstr "Алдын ала қарау биіктігі:"
+msgstr "Нобай биіктігі:"
 
 #: src/_dialogs.ui:553
 msgid "Appearance"
-msgstr "Сыртқы түрі"
+msgstr "Сыртқы көрініс"
 
 #: src/_dialogs.ui:583
 msgid "Switch between applications with <SUPER>+[1, 2, ...]"
@@ -258,7 +258,7 @@ msgstr "Қолданбалар арасында <SUPER>+[1, 2, ...] арқылы
 
 #: src/_dialogs.ui:615
 msgid "Minimize active group instead of switching between its windows"
-msgstr "Белсенді топтың терезелері арасында ауысу орнына оны қайыру"
+msgstr "Терезелері арасында ауысудың орнына белсенді топты қайыру"
 
 #: src/_dialogs.ui:649
 msgid "Switch to the last window with <SUPER>"
@@ -274,8 +274,8 @@ msgstr ""
 
 #: src/_dialogs.ui:677
 msgid "Manage shortcuts..."
-msgstr "Жарлықтарды басқару..."
+msgstr "Пернелер тіркесімдерін басқару..."
 
 #: src/_dialogs.ui:698
 msgid "Keyboard hotkeys"
-msgstr "Пернетақтаның ыстық пернелері"
+msgstr "Пернелер тіркесімдері"
