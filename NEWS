@@ -1,3 +1,90 @@
+0.5.2 (2026-12-22)
+=====
+- SettingsDialog: Set translation domain in the GtkBuilder
+- wayland: Enable workspace related properties in xfwl4
+- Wait a bit before getting window preview at startup
+- Get window previews as soon as possible when they're missing
+- Pin apps dropped from Whisker Menu and application menu
+- build: Fix missing uint declaration
+- I18n: Update po/LINGUAS list
+- Final cleanup after the switch from namespace to class
+- SettingsDialog: Switch from namespace to class
+- Hotkeys: Switch from namespace to class
+- Theme: Switch from namespace to class
+- LauncherEntry: Switch from namespace to class
+- Dock: Switch from namespace to class
+- Xfw: Switch from namespace to class
+- AppInfos: Switch from namespace to class
+- Settings: Switch from namespace to class
+- Plugin: Switch from namespace to class
+- Revert "Add check to prevent adding multiple internal instances of 
+the plugin"
+- Helpers: Explicitly return gboolean in GSourceFuncs and signal 
+handlers
+- Group: Do not pass a pointer reference to a callback
+- Group: Update active state when a window is removed
+- Add toggle to minimize active group, when pressing Super + (1,2..)
+- Hotkeys: Fix settings dialog warning appearing when it shouldn't
+- Use xfce_panel_gtk_show_about_dialog if available
+- ci: Check for C-style constants that shouldn't be used
+- Do not change launchers order when redrawing main box
+- Fix launcher button CSS properties according to orientation
+- Do not change launchers order when showing them again
+- Add 'Launch new instance' action to dock item context menu
+- Allow reordering dock items by dragging without holding Ctrl
+- I18n: Update po/LINGUAS list
+- Activate group menu item on drag and drop
+- Implement dbus launcher count
+- Group: Fix launcher drag crash
+- GroupMenu: set layer-shell monitor on wayland
+- build: Bump min required versions
+- cppcheck: Fix noConstructor
+- cppcheck: Fix returnByReference
+- cppcheck: Fix iterateByValue
+- cppcheck: Fix constVariableReference
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix syntaxError
+- cppcheck: Fix noExplicitConstructor
+- cppcheck: Fix useInitializationList
+- cppcheck: Fix useStlAlgorithm
+- cppcheck: Fix invalidPrintfArgType_sint
+- cppcheck: Fix passedByValue
+- cppcheck: Fix unreadVariable
+- Prefer crx_ instance-id for Chromium fork web apps
+- Add check to prevent adding multiple internal instances of the plugin
+- Use xfw_window_set_button_geometry to tell WMs where taskbar app 
+icons are
+- Add actions menu to group on single window when 
+Settings::noWindowsListIfSingle is active
+- Group: Only show close menu entry if there is windows to close
+- Group: Always show close menu entry in context menu
+- Add website to about dialog
+- Group: Add context menu item to add/manage activation shortcut
+- Add remote group activation by app-id
+- Switch to XfcePanelPlugin::remote-event for keyboard shortcuts
+- Xfw: Replace X11 specific code
+- Hotkeys: Remove dead code
+- Fix copyright year
+- Xfw: Fix switch to previous active window
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- Plugin: Fix wrong signal handler signature
+- Try to match app ID without extension
+- cleanup: Replace NULL/FALSE/TRUE with nullptr/false/true
+- Add constant size for previews
+- Settings: Use BEHAVIOR_DO_NOTHING as default value for middle-click
+- group: Close window on middle-click in preview
+- AppInfos: Add missing sanity check
+- Translation Updates:
+  Albanian, Basque, Bulgarian, Catalan, Chinese (China), Chinese
+  (Taiwan), Croatian, Czech, Danish, Dutch, English (Canada), English
+  (United Kingdom), Estonian, Finnish, French, Galician, Georgian,
+  German, Greek, Hebrew, Hungarian, Indonesian, Interlingue, Italian,
+  Japanese, Kazakh, Korean, Lao, Latvian, Lithuanian, Norwegian Bokmål,
+  Occitan (post 1500), Polish, Portuguese, Portuguese (Brazil),
+  Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish,
+  Thai, Turkish, Ukrainian, Uyghur, Vietnamese
+
 0.5.1 (2026-03-02)
 =====
 - build: Rename POTFILES.in to POTFILES
