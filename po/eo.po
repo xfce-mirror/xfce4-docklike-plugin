@@ -1,0 +1,285 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-docklike-plugin package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Iris Ilexiris <iris.ilexiris@gmail.com>, 2025
+# Nick Schermer <nick@xfce.org>, 2025
+# Robin van der Vliet <info@robinvandervliet.com>, 2026
+# Warut Bunprasert <warut.b@disroot.org>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce-panel-plugins.xfce4-docklike-plugin\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-11-14 01:00+0100\n"
+"PO-Revision-Date: 2023-02-22 11:02+0000\n"
+"Last-Translator: Warut Bunprasert <warut.b@disroot.org>, 2026\n"
+"Language-Team: Esperanto (https://app.transifex.com/xfce/teams/16840/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/AppInfos.cpp:362
+msgid "Select Launcher"
+msgstr "Elekti lanĉilon"
+
+#: src/AppInfos.cpp:363
+msgid "_Cancel"
+msgstr "_Nuligi"
+
+#: src/AppInfos.cpp:363
+msgid "_Open"
+msgstr "_Malfermi"
+
+#: src/Group.cpp:981
+msgid "Pinned to Dock"
+msgstr "Alpinglita al la doko"
+
+#: src/Group.cpp:981
+msgid "Pin to Dock"
+msgstr "Alpingli al la doko"
+
+#: src/Group.cpp:999
+msgid "Add activation shortcut..."
+msgstr "Aldoni aktivigan fulmoklavon..."
+
+#: src/Group.cpp:1010
+msgid "Manage activation shortcut..."
+msgstr "Administri aktivigan fulmoklavon..."
+
+#: src/Group.cpp:1032
+msgid "Edit Launcher..."
+msgstr "Redakti lanĉilon..."
+
+#: src/Group.cpp:1040 src/_dialogs.ui:231
+msgid "Launch new instance"
+msgstr "Lanĉi novan instancon"
+
+#. when a pinned app loses its icon (typically the app is uninstalled) the
+#. user may want to remove it from the dock
+#: src/Group.cpp:1072
+msgid "Remove"
+msgstr "Forigi"
+
+#. we weren't able to find a launcher for this app, let the user set it
+#. manually
+#: src/Group.cpp:1085
+msgid "Select Launcher..."
+msgstr "Elekti lanĉilon..."
+
+#: src/Group.cpp:1094
+msgid "Create Launcher..."
+msgstr "Krei lanĉilon..."
+
+#: src/Group.cpp:1106
+msgid "Window Actions"
+msgstr "Fenestraj agoj"
+
+#: src/Group.cpp:1113
+msgid "Close"
+msgstr "Fermi"
+
+#: src/Group.cpp:1113
+msgid "Close All"
+msgstr "Fermi ĉiujn"
+
+#: src/Plugin.cpp:126
+msgid "translator-credits"
+msgstr ""
+"Robin van der Vliet <info@robinvandervliet.com>\n"
+"Iris Ilexiris <iris.ilexiris@gmail.com>"
+
+#: src/SettingsDialog.cpp:39
+#, c-format
+msgid "<b>Only the first %u hotkeys are enabled.</b>\n"
+msgstr "<b>Nur la unuaj %u klavkombinoj estas ŝaltitaj.</b>\n"
+
+#: src/SettingsDialog.cpp:46
+msgid "<b>Only the first hotkey is enabled.</b>\n"
+msgstr "<b>Nur la unua klavkombino estas ŝaltita.</b>\n"
+
+#: src/SettingsDialog.cpp:50
+msgid "<b>No hotkeys enabled.</b>\n"
+msgstr "<b>Neniuj klavkombinoj ŝaltitaj.</b>\n"
+
+#: src/SettingsDialog.cpp:54
+#, c-format
+msgid ""
+"The &lt;SUPER&gt;+%u combination seems already mapped to another command.\n"
+"Check your Xfce keyboard settings."
+msgstr ""
+"La kombino &lt;SUPER&gt;+%u ŝajne jam estas asignita al alia komando.\n"
+"Kontrolu viajn klavarajn agordojn de Xfce."
+
+#: src/docklike.desktop.in:5
+msgid "Docklike Taskbar"
+msgstr "Dokeca taskostrio"
+
+#: src/docklike.desktop.in:6
+msgid "A modern, minimalist taskbar for Xfce"
+msgstr "Moderna, minimumisma taskostrio por Xfce"
+
+#: src/_dialogs.ui:54
+msgid "_Help"
+msgstr "_Helpo"
+
+#: src/_dialogs.ui:70
+msgid "_Close"
+msgstr "_Fermi"
+
+#: src/_dialogs.ui:115
+msgid "Don't show the window list for a single window"
+msgstr "Ne montri la fenestroliston por unuopa fenestro"
+
+#: src/_dialogs.ui:130
+msgid "Only show applications on the current workspace"
+msgstr "Montri nur aplikaĵojn en la nuna laborspaco"
+
+#: src/_dialogs.ui:145
+msgid "Only show applications on the current display"
+msgstr "Montri nur aplikaĵojn sur la nuna ekrano"
+
+#: src/_dialogs.ui:160
+msgid "Show preview thumbnails for open windows"
+msgstr "Montri antaŭrigardajn bildetojn de malfermitaj fenestroj"
+
+#: src/_dialogs.ui:176
+msgid "Show the number of open windows (if more than 2)"
+msgstr "Montri la nombron de malfermitaj fenestroj (se pli ol 2)"
+
+#: src/_dialogs.ui:192
+msgid "Disable D-Bus launcher counts"
+msgstr "Malŝalti lanĉilajn nombrojn de D-Bus"
+
+#: src/_dialogs.ui:217
+msgid "Middle mouse button:"
+msgstr "Meza musbutono:"
+
+#: src/_dialogs.ui:230
+msgid "Close all"
+msgstr "Fermi ĉiujn"
+
+#: src/_dialogs.ui:232
+msgid "Do Nothing"
+msgstr "Fari nenion"
+
+#: src/_dialogs.ui:254
+msgid "Behavior"
+msgstr "Konduto"
+
+#: src/_dialogs.ui:287
+msgid "Active indicator style:"
+msgstr "Stilo de aktiva indikilo:"
+
+#: src/_dialogs.ui:300 src/_dialogs.ui:331
+msgid "Bars"
+msgstr "Strioj"
+
+#: src/_dialogs.ui:301 src/_dialogs.ui:332
+msgid "Dots"
+msgstr "Punktoj"
+
+#: src/_dialogs.ui:302 src/_dialogs.ui:333
+msgid "Rectangles"
+msgstr "Rektanguloj"
+
+#: src/_dialogs.ui:303 src/_dialogs.ui:334
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: src/_dialogs.ui:304 src/_dialogs.ui:335
+msgid "Circles"
+msgstr "Cirkloj"
+
+#: src/_dialogs.ui:305 src/_dialogs.ui:336
+msgid "None"
+msgstr "Nenio"
+
+#: src/_dialogs.ui:318
+msgid "Inactive indicator style:"
+msgstr "Stilo de malaktiva indikilo:"
+
+#: src/_dialogs.ui:349
+msgid "Indicator orientation:"
+msgstr "Orientiĝo de indikilo:"
+
+#: src/_dialogs.ui:361
+msgid "Automatic"
+msgstr "Aŭtomata"
+
+#: src/_dialogs.ui:362
+msgid "Bottom"
+msgstr "Malsupre"
+
+#: src/_dialogs.ui:363
+msgid "Right"
+msgstr "Dekstra"
+
+#: src/_dialogs.ui:364
+msgid "Top"
+msgstr "Supre"
+
+#: src/_dialogs.ui:365
+msgid "Left"
+msgstr "Maldekstra"
+
+#: src/_dialogs.ui:375
+msgid "Get indicator color from theme"
+msgstr "Preni la koloron de indikilo el la etoso"
+
+#: src/_dialogs.ui:401
+msgid "Active indicator:"
+msgstr "Aktiva indikilo:"
+
+#: src/_dialogs.ui:425
+msgid "Inactive indicator:"
+msgstr "Malaktiva indikilo:"
+
+#: src/_dialogs.ui:452
+msgid "Force icon size:"
+msgstr "Devigi grandon de bildsimboloj:"
+
+#: src/_dialogs.ui:496
+msgid "Preview width:"
+msgstr "Larĝo de antaŭrigardo:"
+
+#: src/_dialogs.ui:525
+msgid "Preview height:"
+msgstr "Alto de antaŭrigardo:"
+
+#: src/_dialogs.ui:553
+msgid "Appearance"
+msgstr "Aspekto"
+
+#: src/_dialogs.ui:583
+msgid "Switch between applications with <SUPER>+[1, 2, ...]"
+msgstr "Ŝanĝi inter aplikaĵoj per <SUPER>+[1, 2, ...]"
+
+#: src/_dialogs.ui:615
+msgid "Minimize active group instead of switching between its windows"
+msgstr "Minimumigi la aktivan grupon anstataŭ ŝanĝi inter ĝiaj fenestroj"
+
+#: src/_dialogs.ui:649
+msgid "Switch to the last window with <SUPER>"
+msgstr "Iri al la lasta fenestro per <SUPER>"
+
+#: src/_dialogs.ui:665
+msgid ""
+"The left &lt;SUPER&gt; key seems already mapped to another command.\n"
+"Check your Xfce keyboard settings."
+msgstr ""
+"La maldekstra klavo &lt;SUPER&gt; ŝajne jam estas asignita al alia komando.\n"
+"Kontrolu viajn klavarajn agordojn de Xfce."
+
+#: src/_dialogs.ui:677
+msgid "Manage shortcuts..."
+msgstr "Administri fulmoklavojn..."
+
+#: src/_dialogs.ui:698
+msgid "Keyboard hotkeys"
+msgstr "Klavkombinoj"
