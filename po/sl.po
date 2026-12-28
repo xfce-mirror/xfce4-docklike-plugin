@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xfce-panel-plugins.xfce4-docklike-plugin\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-08-18 12:59+0200\n"
+"POT-Creation-Date: 2026-11-14 01:00+0100\n"
 "PO-Revision-Date: 2023-02-22 11:02+0000\n"
 "Last-Translator: Dejweed, 2026\n"
 "Language-Team: Slovenian (https://app.transifex.com/xfce/teams/16840/sl/)\n"
@@ -25,67 +25,71 @@ msgstr ""
 "Language: sl\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
 
-#: src/AppInfos.cpp:354
+#: src/AppInfos.cpp:362
 msgid "Select Launcher"
 msgstr "Izberi zaganjalnik"
 
-#: src/AppInfos.cpp:355
+#: src/AppInfos.cpp:363
 msgid "_Cancel"
 msgstr "_Prekliči"
 
-#: src/AppInfos.cpp:355
+#: src/AppInfos.cpp:363
 msgid "_Open"
 msgstr "_Odpri"
 
-#: src/Group.cpp:938
+#: src/Group.cpp:981
 msgid "Pinned to Dock"
 msgstr "Pripeto v sidrišče"
 
-#: src/Group.cpp:938
+#: src/Group.cpp:981
 msgid "Pin to Dock"
 msgstr "Pripni v sidrišče"
 
-#: src/Group.cpp:956
+#: src/Group.cpp:999
 msgid "Add activation shortcut..."
 msgstr "Dodaj bližnjično tipko ..."
 
-#: src/Group.cpp:967
+#: src/Group.cpp:1010
 msgid "Manage activation shortcut..."
 msgstr "Uredi bližnjično tipko ..."
 
-#: src/Group.cpp:989
+#: src/Group.cpp:1032
 msgid "Edit Launcher..."
 msgstr "Uredi zaganjalnik ..."
 
+#: src/Group.cpp:1040 src/_dialogs.ui:231
+msgid "Launch new instance"
+msgstr "Zaženi novo instanco"
+
 #. when a pinned app loses its icon (typically the app is uninstalled) the
 #. user may want to remove it from the dock
-#: src/Group.cpp:1021
+#: src/Group.cpp:1072
 msgid "Remove"
 msgstr "Odstrani"
 
 #. we weren't able to find a launcher for this app, let the user set it
 #. manually
-#: src/Group.cpp:1034
+#: src/Group.cpp:1085
 msgid "Select Launcher..."
 msgstr "Izberi zaganjalnik ..."
 
-#: src/Group.cpp:1043
+#: src/Group.cpp:1094
 msgid "Create Launcher..."
 msgstr "Ustvari zaganjalnik ..."
 
-#: src/Group.cpp:1055
+#: src/Group.cpp:1106
 msgid "Window Actions"
 msgstr "Dejanja okna"
 
-#: src/Group.cpp:1062
+#: src/Group.cpp:1113
 msgid "Close"
 msgstr "Zapri"
 
-#: src/Group.cpp:1062
+#: src/Group.cpp:1113
 msgid "Close All"
 msgstr "Zapri vse"
 
-#: src/Plugin.cpp:122
+#: src/Plugin.cpp:126
 msgid "translator-credits"
 msgstr "Prevod: Kiberpipa, KaBUM"
 
@@ -158,10 +162,6 @@ msgstr "Srednja tipka miške:"
 #: src/_dialogs.ui:230
 msgid "Close all"
 msgstr "Zapri vse"
-
-#: src/_dialogs.ui:231
-msgid "Launch new instance"
-msgstr "Zaženi novo instanco"
 
 #: src/_dialogs.ui:232
 msgid "Do Nothing"
@@ -259,11 +259,15 @@ msgstr "Videz"
 msgid "Switch between applications with <SUPER>+[1, 2, ...]"
 msgstr "Preklapljaj med programi s <SUPER>+[1, 2, ...]"
 
-#: src/_dialogs.ui:610
+#: src/_dialogs.ui:615
+msgid "Minimize active group instead of switching between its windows"
+msgstr "Minimiraj skupino namesto preklapljanja med njenimi okni"
+
+#: src/_dialogs.ui:649
 msgid "Switch to the last window with <SUPER>"
 msgstr "Preklopi na zadnje okno s <SUPER>"
 
-#: src/_dialogs.ui:626
+#: src/_dialogs.ui:665
 msgid ""
 "The left &lt;SUPER&gt; key seems already mapped to another command.\n"
 "Check your Xfce keyboard settings."
@@ -271,10 +275,10 @@ msgstr ""
 "Kombinacijo levi &lt;SUPER&gt;+%u že uporablja nek drug ukaz.\n"
 "Preverite nastavitev tipkovnice."
 
-#: src/_dialogs.ui:638
+#: src/_dialogs.ui:677
 msgid "Manage shortcuts..."
 msgstr "Uredi bližnjične tipke ..."
 
-#: src/_dialogs.ui:659
+#: src/_dialogs.ui:698
 msgid "Keyboard hotkeys"
 msgstr "Hitre tipke"
