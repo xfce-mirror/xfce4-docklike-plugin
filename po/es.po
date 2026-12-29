@@ -11,15 +11,16 @@
 # Xfce Bot <transifex@xfce.org>, 2025
 # Nick Schermer <nick@xfce.org>, 2026
 # Casper, 2026
+# Fran <fran.morenomunoz@posteo.de>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: xfce-panel-plugins.xfce4-docklike-plugin\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-08-18 12:59+0200\n"
+"POT-Creation-Date: 2026-11-14 01:00+0100\n"
 "PO-Revision-Date: 2023-02-22 11:02+0000\n"
-"Last-Translator: Casper, 2026\n"
+"Last-Translator: Fran <fran.morenomunoz@posteo.de>, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/xfce/teams/16840/es/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,69 +28,74 @@ msgstr ""
 "Language: es\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: src/AppInfos.cpp:354
+#: src/AppInfos.cpp:362
 msgid "Select Launcher"
 msgstr "Seleccionar lanzador"
 
-#: src/AppInfos.cpp:355
+#: src/AppInfos.cpp:363
 msgid "_Cancel"
 msgstr "_Cancelar"
 
-#: src/AppInfos.cpp:355
+#: src/AppInfos.cpp:363
 msgid "_Open"
 msgstr "_Abrir"
 
-#: src/Group.cpp:938
+#: src/Group.cpp:981
 msgid "Pinned to Dock"
 msgstr "Anclado a la barra de tareas tipo muelle"
 
-#: src/Group.cpp:938
+#: src/Group.cpp:981
 msgid "Pin to Dock"
 msgstr "Anclar a la barra de tareas tipo muelle"
 
-#: src/Group.cpp:956
+#: src/Group.cpp:999
 msgid "Add activation shortcut..."
 msgstr "Añadir acceso directo de activación..."
 
-#: src/Group.cpp:967
+#: src/Group.cpp:1010
 msgid "Manage activation shortcut..."
 msgstr "Administrar acceso directo de activación..."
 
-#: src/Group.cpp:989
+#: src/Group.cpp:1032
 msgid "Edit Launcher..."
 msgstr "Editar lanzador..."
 
+#: src/Group.cpp:1040 src/_dialogs.ui:231
+msgid "Launch new instance"
+msgstr "Lanzar nueva instancia"
+
 #. when a pinned app loses its icon (typically the app is uninstalled) the
 #. user may want to remove it from the dock
-#: src/Group.cpp:1021
+#: src/Group.cpp:1072
 msgid "Remove"
 msgstr "Eliminar"
 
 #. we weren't able to find a launcher for this app, let the user set it
 #. manually
-#: src/Group.cpp:1034
+#: src/Group.cpp:1085
 msgid "Select Launcher..."
 msgstr "Seleccionar lanzador..."
 
-#: src/Group.cpp:1043
+#: src/Group.cpp:1094
 msgid "Create Launcher..."
 msgstr "Crear lanzador..."
 
-#: src/Group.cpp:1055
+#: src/Group.cpp:1106
 msgid "Window Actions"
 msgstr "Acciones de ventana"
 
-#: src/Group.cpp:1062
+#: src/Group.cpp:1113
 msgid "Close"
 msgstr "Cerrar"
 
-#: src/Group.cpp:1062
+#: src/Group.cpp:1113
 msgid "Close All"
 msgstr "Cerrar todas"
 
-#: src/Plugin.cpp:122
+#: src/Plugin.cpp:126
 msgid "translator-credits"
 msgstr ""
+"Francisco Moreno Muñoz <fran.morenomunoz@posteo.de>, 2026\n"
 "Toni Estevez <toni.estevez@gmail.com>, 2021\n"
 "Pablo Roberto Francisco Lezaeta Reyes <prflr88@gmail.com>, 2014-2015\n"
 "Adolfo Jayme Barrientos, 2014\n"
@@ -128,7 +134,7 @@ msgstr "Una moderna y minimalista barra de tareas para Xfce"
 
 #: src/_dialogs.ui:54
 msgid "_Help"
-msgstr "_Ayudar"
+msgstr "_Ayuda"
 
 #: src/_dialogs.ui:70
 msgid "_Close"
@@ -165,10 +171,6 @@ msgstr "Botón medio del ratón:"
 #: src/_dialogs.ui:230
 msgid "Close all"
 msgstr "Cerrar todo"
-
-#: src/_dialogs.ui:231
-msgid "Launch new instance"
-msgstr "Lanzar nueva instancia"
 
 #: src/_dialogs.ui:232
 msgid "Do Nothing"
@@ -266,11 +268,15 @@ msgstr "Apariencia"
 msgid "Switch between applications with <SUPER>+[1, 2, ...]"
 msgstr "Cambiar de aplicación con <SUPER>+[1, 2, ...]"
 
-#: src/_dialogs.ui:610
+#: src/_dialogs.ui:615
+msgid "Minimize active group instead of switching between its windows"
+msgstr "Minimizar el grupo activo en vez de cambiar entre sus ventanas"
+
+#: src/_dialogs.ui:649
 msgid "Switch to the last window with <SUPER>"
 msgstr "Cambiar a la última aplicación con <SUPER>"
 
-#: src/_dialogs.ui:626
+#: src/_dialogs.ui:665
 msgid ""
 "The left &lt;SUPER&gt; key seems already mapped to another command.\n"
 "Check your Xfce keyboard settings."
@@ -278,10 +284,10 @@ msgstr ""
 "La tecla &lt;SUPER&gt izquierda parece estar ya asignada a otro comando. \n"
 "Revisa la configuración del teclado de Xfce."
 
-#: src/_dialogs.ui:638
+#: src/_dialogs.ui:677
 msgid "Manage shortcuts..."
 msgstr "Administrar accesos directos..."
 
-#: src/_dialogs.ui:659
+#: src/_dialogs.ui:698
 msgid "Keyboard hotkeys"
 msgstr "Atajos de teclado"
