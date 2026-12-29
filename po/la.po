@@ -1,0 +1,280 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-docklike-plugin package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Richard Neville, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce-panel-plugins.xfce4-docklike-plugin\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-11-14 01:00+0100\n"
+"PO-Revision-Date: 2023-02-22 11:02+0000\n"
+"Last-Translator: Richard Neville, 2026\n"
+"Language-Team: Latin (https://app.transifex.com/xfce/teams/16840/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/AppInfos.cpp:362
+msgid "Select Launcher"
+msgstr "Sēlige iaculātōrem"
+
+#: src/AppInfos.cpp:363
+msgid "_Cancel"
+msgstr "_Rescinde"
+
+#: src/AppInfos.cpp:363
+msgid "_Open"
+msgstr "_Aperī"
+
+#: src/Group.cpp:981
+msgid "Pinned to Dock"
+msgstr "Ad saeptum īcōnum affīxa"
+
+#: src/Group.cpp:981
+msgid "Pin to Dock"
+msgstr "Affīge ad saeptum īcōnum"
+
+#: src/Group.cpp:999
+msgid "Add activation shortcut..."
+msgstr "Adde compendium clāviātūrae ad applicātiōnem excitandam..."
+
+#: src/Group.cpp:1010
+msgid "Manage activation shortcut..."
+msgstr "Administrā compendium clāviātūrae ad applicātiōnem excitandam..."
+
+#: src/Group.cpp:1032
+msgid "Edit Launcher..."
+msgstr "Mūtā iaculātōrem..."
+
+#: src/Group.cpp:1040 src/_dialogs.ui:231
+msgid "Launch new instance"
+msgstr "Incipe novum exemplār"
+
+#. when a pinned app loses its icon (typically the app is uninstalled) the
+#. user may want to remove it from the dock
+#: src/Group.cpp:1072
+msgid "Remove"
+msgstr "Removē"
+
+#. we weren't able to find a launcher for this app, let the user set it
+#. manually
+#: src/Group.cpp:1085
+msgid "Select Launcher..."
+msgstr "Sēlige iaculātōrem..."
+
+#: src/Group.cpp:1094
+msgid "Create Launcher..."
+msgstr "Creā iaculātōrem..."
+
+#: src/Group.cpp:1106
+msgid "Window Actions"
+msgstr "Āctiōnēs fenestrae"
+
+#: src/Group.cpp:1113
+msgid "Close"
+msgstr "Claude"
+
+#: src/Group.cpp:1113
+msgid "Close All"
+msgstr "Claude omnēs"
+
+#: src/Plugin.cpp:126
+msgid "translator-credits"
+msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
+
+#: src/SettingsDialog.cpp:39
+#, c-format
+msgid "<b>Only the first %u hotkeys are enabled.</b>\n"
+msgstr "<b>Prīma tantum %u compendia clāviātūrae āctīva sunt.</b>\n"
+
+#: src/SettingsDialog.cpp:46
+msgid "<b>Only the first hotkey is enabled.</b>\n"
+msgstr "<b>Prīmum tantum compendium clāviātūrae āctīvum est.</b>\n"
+
+#: src/SettingsDialog.cpp:50
+msgid "<b>No hotkeys enabled.</b>\n"
+msgstr "<b>Nūlla compendia clāviātūrae āctīva sunt.</b>\n"
+
+#: src/SettingsDialog.cpp:54
+#, c-format
+msgid ""
+"The &lt;SUPER&gt;+%u combination seems already mapped to another command.\n"
+"Check your Xfce keyboard settings."
+msgstr ""
+"Compendium &lt;SUPER&gt;+%u iam aliī iussō assignātum esse vidētur.\n"
+"Inspice optiōnēs clāviātūrae Xfce."
+
+#: src/docklike.desktop.in:5
+msgid "Docklike Taskbar"
+msgstr "Saeptum āctiōnum cum īcōnibus"
+
+#: src/docklike.desktop.in:6
+msgid "A modern, minimalist taskbar for Xfce"
+msgstr "Saeptum āctiōnum modernum et simplex prō Xfce"
+
+#: src/_dialogs.ui:54
+msgid "_Help"
+msgstr "Au_xilium"
+
+#: src/_dialogs.ui:70
+msgid "_Close"
+msgstr "_Claude"
+
+#: src/_dialogs.ui:115
+msgid "Don't show the window list for a single window"
+msgstr "Nōlī ostendere indicem fenestrārum sī ūna tantum aperta est"
+
+#: src/_dialogs.ui:130
+msgid "Only show applications on the current workspace"
+msgstr "Ostende tantum applicātiōnēs in praesentī āreā labōris"
+
+#: src/_dialogs.ui:145
+msgid "Only show applications on the current display"
+msgstr "Ostende tantum applicātiōnēs in praesentī scrīniō"
+
+#: src/_dialogs.ui:160
+msgid "Show preview thumbnails for open windows"
+msgstr "Ostende imāginēs parvās fenestrārum apertārum"
+
+#: src/_dialogs.ui:176
+msgid "Show the number of open windows (if more than 2)"
+msgstr "Ostende numerum fenestrārum apertārum (sī plūrēs quam duae sunt)"
+
+#: src/_dialogs.ui:192
+msgid "Disable D-Bus launcher counts"
+msgstr "Numerōs iaculātōrum per D-Bus ināctīvā"
+
+#: src/_dialogs.ui:217
+msgid "Middle mouse button:"
+msgstr "Bulla media mūris:"
+
+#: src/_dialogs.ui:230
+msgid "Close all"
+msgstr "Claude omnēs"
+
+#: src/_dialogs.ui:232
+msgid "Do Nothing"
+msgstr "Nihil age"
+
+#: src/_dialogs.ui:254
+msgid "Behavior"
+msgstr "Mōrēs"
+
+#: src/_dialogs.ui:287
+msgid "Active indicator style:"
+msgstr "Fōrma indicātōris āctuōsī:"
+
+#: src/_dialogs.ui:300 src/_dialogs.ui:331
+msgid "Bars"
+msgstr "Virgae"
+
+#: src/_dialogs.ui:301 src/_dialogs.ui:332
+msgid "Dots"
+msgstr "Pūncta"
+
+#: src/_dialogs.ui:302 src/_dialogs.ui:333
+msgid "Rectangles"
+msgstr "Rēctangula"
+
+#: src/_dialogs.ui:303 src/_dialogs.ui:334
+msgid "Ciliora"
+msgstr "Ciliora"
+
+#: src/_dialogs.ui:304 src/_dialogs.ui:335
+msgid "Circles"
+msgstr "Circulī"
+
+#: src/_dialogs.ui:305 src/_dialogs.ui:336
+msgid "None"
+msgstr "Sine indicātōre"
+
+#: src/_dialogs.ui:318
+msgid "Inactive indicator style:"
+msgstr "Fōrma indicātōris nōn āctuōsī:"
+
+#: src/_dialogs.ui:349
+msgid "Indicator orientation:"
+msgstr "Situs indicātōris:"
+
+#: src/_dialogs.ui:361
+msgid "Automatic"
+msgstr "Sponte"
+
+#: src/_dialogs.ui:362
+msgid "Bottom"
+msgstr "Īnfrā"
+
+#: src/_dialogs.ui:363
+msgid "Right"
+msgstr "Dextrā"
+
+#: src/_dialogs.ui:364
+msgid "Top"
+msgstr "Suprā"
+
+#: src/_dialogs.ui:365
+msgid "Left"
+msgstr "Sinistrā"
+
+#: src/_dialogs.ui:375
+msgid "Get indicator color from theme"
+msgstr "Sūme colōrem indicātōris ex themate"
+
+#: src/_dialogs.ui:401
+msgid "Active indicator:"
+msgstr "Indicātor āctuōsus:"
+
+#: src/_dialogs.ui:425
+msgid "Inactive indicator:"
+msgstr "Indicātor nōn āctuōsus:"
+
+#: src/_dialogs.ui:452
+msgid "Force icon size:"
+msgstr "Magnitūdinem īcōnum fīge:"
+
+#: src/_dialogs.ui:496
+msgid "Preview width:"
+msgstr "Lātitūdō praevīsī:"
+
+#: src/_dialogs.ui:525
+msgid "Preview height:"
+msgstr "Altitūdō praevīsī:"
+
+#: src/_dialogs.ui:553
+msgid "Appearance"
+msgstr "Aspectus"
+
+#: src/_dialogs.ui:583
+msgid "Switch between applications with <SUPER>+[1, 2, ...]"
+msgstr "Alternā inter applicātiōnēs per <SUPER>+[1, 2, ...]"
+
+#: src/_dialogs.ui:615
+msgid "Minimize active group instead of switching between its windows"
+msgstr "Redūce coetum āctuōsum ad īcōnem nec inter eius fenestrās alternā"
+
+#: src/_dialogs.ui:649
+msgid "Switch to the last window with <SUPER>"
+msgstr "Redī ad priōrem fenestram per <SUPER>"
+
+#: src/_dialogs.ui:665
+msgid ""
+"The left &lt;SUPER&gt; key seems already mapped to another command.\n"
+"Check your Xfce keyboard settings."
+msgstr ""
+"Clāvis sinistra &lt;SUPER&gt; iam aliī iussō assignāta esse vidētur.\n"
+"Inspice optiōnēs clāviātūrae Xfce."
+
+#: src/_dialogs.ui:677
+msgid "Manage shortcuts..."
+msgstr "Administrā compendia clāviātūrae..."
+
+#: src/_dialogs.ui:698
+msgid "Keyboard hotkeys"
+msgstr "Compendia clāviātūrae"
